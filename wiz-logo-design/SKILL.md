@@ -19,7 +19,7 @@ Turn brand meaning into a small, memorable visual relationship. Do not begin by 
    - likely ambiguity or weakness;
    - monochrome and small-size behavior.
 5. Develop the strongest direction with controlled geometry, optical balance, a distinctive silhouette, and deliberate negative space. Prefer subtraction, sharing, replacement, cropping, or recombination over added decoration.
-6. Validate before presentation: one-second recognition, category fit, uniqueness, black-and-white survival, 16–24 px legibility, silhouette recognition, optical balance, and similarity risk.
+6. Validate before presentation with the rationale hidden: one-second perception, category fit, uniqueness, black-and-white survival, 16–24 px legibility, silhouette recognition, optical balance, and similarity risk. Reject a mark when its dominant unintended reading contradicts the intended concept.
 
 ## Non-negotiable principles
 
@@ -28,7 +28,8 @@ Turn brand meaning into a small, memorable visual relationship. Do not begin by 
 - Match the industry's visual grammar. A clever form that signals the wrong category is a failed logo.
 - Preserve legibility when manipulating Chinese characters or letters. Break convention only when the original form remains reconstructable at a glance.
 - Never infer a Chinese radical or component from meaning alone. Keep glyph structure, radical classification, dictionary meaning, and free association in separate fields; discard any concept whose claimed decomposition is unverified.
-- Never claim a multi-letter monogram unless every claimed letter is intentionally constructed and independently recoverable. When a brand supplies two or more useful initials, include at least one two-or-more-letter direction unless the user requests a single-letter mark.
+- Never claim a multi-letter monogram unless every claimed letter is intentionally constructed and independently recoverable. Multi-letter coverage is an exploration prompt, not a quality target: try it when useful, but never prefer it over a stronger single-letter or non-letter mark merely because it contains more letters.
+- Judge the visible mark before reading its rationale. If it reads primarily as a generic arrow, tie, shield, or another unintended object, revise or reject it instead of explaining the mismatch away.
 - Optical balance outranks strict geometric symmetry; intentionally uneven forms can look more stable.
 - Make the visual idea work before writing the rationale. A long story cannot rescue a weak mark.
 - Use the creator's methods as general design knowledge. Never copy a case composition, reproduce a published logo, or market the output as designed by the creator.
