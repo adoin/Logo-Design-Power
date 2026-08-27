@@ -1,0 +1,4 @@
+interface:
+  display_name: "维兹 Logo 设计法"
+  short_description: "从品牌语义到可验证原创图形的系统化 Logo 创意方法"
+  default_prompt: "使用 $wiz-logo-design 根据我的品牌信息提出 Logo 创意方向。"
