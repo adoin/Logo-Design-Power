@@ -26,7 +26,9 @@ Skill 从抖音博主“维兹logo设计”的公开视频中整理了正负形�
    ↓
 LLM 调用 $wiz-logo-design
    ↓
-生成多个 Logo 创意方向
+显示品牌事实、素材表和多个 Logo 创意卡
+   ↓
+反证淘汰并停止，等待人工选择
    ↓
 人工选择并修改一个方向
    ↓
@@ -38,6 +40,8 @@ LLM 输出“视觉构造说明 + 生图提示词”
 ```
 
 不要跳过创意阶段，直接向生图模型输入“帮我做一个高级、简约的 Logo”。这类提示通常只会得到风格化但缺少品牌逻辑的通用图形。
+
+默认情况下，即使请求写的是“设计一个 Logo”，Skill 也会先停在纯文字创意阶段，不会立即生图或创建 SVG。选择方向之后，再发起第二阶段任务。
 
 ## 如何调用
 
@@ -130,6 +134,7 @@ R 的内部负形形成抽象定位标记，但不要出现写实地图图钉。
 - [`SKILL.md`](SKILL.md)：供 LLM 加载的英文 Skill 入口。
 - [`SKILL.zh-CN.md`](SKILL.zh-CN.md)：便于中文阅读和审阅的独立版本。
 - [`references/method-library.md`](references/method-library.md)：完整设计方法库。
+- [`references/concept-stage.md`](references/concept-stage.md)：新 Logo 任务的创意卡、反证淘汰和强制停止流程。
 - [`references/hanzi-structure-validation.md`](references/hanzi-structure-validation.md)：汉字拆解、偏旁命名和笔画改造的强制核验规则。
 - [`references/lettermark-validation.md`](references/lettermark-validation.md)：英文名、拼音和多字母组合的覆盖与识别核验规则。
 - [`references/video-index.md`](references/video-index.md)：109 条视频的发布时间顺序与主题索引。

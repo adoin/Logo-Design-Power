@@ -7,19 +7,15 @@ description: Create or critique original brand logos using the distilled ideatio
 
 Turn brand meaning into a small, memorable visual relationship. Do not begin by decorating a word or drawing the first obvious industry icon.
 
-## Workflow
+## Workflow and stage gate
 
-1. Extract the brand name, industry, audience, personality, required and prohibited associations, media sizes, and color constraints. State reasonable assumptions when essential information is missing.
-2. Build a three-column semantic inventory: name/character or letter features, industry/product features, and emotional/cultural features. If a direction manipulates Chinese characters, complete the structure gate in [Chinese character validation](references/hanzi-structure-validation.md). If it uses initials or a Latin name, complete the coverage gate in [lettermark validation](references/lettermark-validation.md) before proposing it.
-3. Select one primary creative relationship from [the method library](references/method-library.md). Add at most one supporting relationship. The concept must remain explainable in one sentence.
-4. Produce 3–5 genuinely different directions. For each direction, provide:
-   - a concept sentence: “Use a feature of A to share, replace, reveal, or combine with B, expressing C”;
-   - the construction method and key geometry;
-   - why it fits the brand and industry;
-   - likely ambiguity or weakness;
-   - monochrome and small-size behavior.
-5. Develop the strongest direction with controlled geometry, optical balance, a distinctive silhouette, and deliberate negative space. Prefer subtraction, sharing, replacement, cropping, or recombination over added decoration.
-6. Validate before presentation with the rationale hidden: one-second perception, category fit, uniqueness, black-and-white survival, 16–24 px legibility, silhouette recognition, optical balance, and similarity risk. Reject a mark when its dominant unintended reading contradicts the intended concept.
+Treat concept selection and visual production as separate stages.
+
+1. For a new brand or an unselected direction, read and execute [the concept stage](references/concept-stage.md). Show every required intermediate artifact in the response; saying that analysis or validation was completed is not evidence.
+2. End the concept-stage response after presenting the comparison and recommendation. Do not call an image generator, draw SVG, choose final colors, create a presentation board, or claim a final logo. Ask the user to select, combine, reject, or revise directions.
+3. Proceed to visual production only after the user selects a direction. If the user explicitly requests an uninterrupted end-to-end run, still show and evaluate the concept cards before producing any visual.
+4. Develop only the selected relationship with controlled geometry, optical balance, a distinctive silhouette, and deliberate negative space. Prefer subtraction, sharing, replacement, cropping, or recombination over added decoration.
+5. Validate the visible result with the rationale hidden: one-second perception, category fit, uniqueness, black-and-white survival, 16–24 px legibility, silhouette recognition, optical balance, and similarity risk. Reject a mark when its dominant unintended reading contradicts the intended concept.
 
 ## Non-negotiable principles
 
@@ -32,11 +28,14 @@ Turn brand meaning into a small, memorable visual relationship. Do not begin by 
 - Judge the visible mark before reading its rationale. If it reads primarily as a generic arrow, tie, shield, or another unintended object, revise or reject it instead of explaining the mismatch away.
 - Optical balance outranks strict geometric symmetry; intentionally uneven forms can look more stable.
 - Make the visual idea work before writing the rationale. A long story cannot rescue a weak mark.
+- A category cue is not a brand concept. Every recommended direction needs at least one brand-specific anchor that would not transfer unchanged to a competitor.
+- Do not select first and write alternatives afterward. Candidate cards and elimination evidence must exist before a recommendation or visual is produced.
 - Use the creator's methods as general design knowledge. Never copy a case composition, reproduce a published logo, or market the output as designed by the creator.
 
 ## Reference routing
 
 - Read [the method library](references/method-library.md) when generating or refining concepts.
+- Read [the concept stage](references/concept-stage.md) for every new logo brief until the user has selected a direction.
 - Read [Chinese character validation](references/hanzi-structure-validation.md) whenever a concept decomposes, shares, replaces, removes, or renames a Chinese character component.
 - Read [lettermark validation](references/lettermark-validation.md) whenever a concept uses initials, a Latin brand name, pinyin, or a multi-letter monogram.
 - Read [the video source index](references/video-index.md) only when tracing methods to the chronological source inventory or checking coverage. Ordinary design tasks do not need the full index.
