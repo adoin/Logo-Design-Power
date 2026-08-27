@@ -131,6 +131,7 @@ R 的内部负形形成抽象定位标记，但不要出现写实地图图钉。
 - [`SKILL.zh-CN.md`](SKILL.zh-CN.md)：便于中文阅读和审阅的独立版本。
 - [`references/method-library.md`](references/method-library.md)：完整设计方法库。
 - [`references/hanzi-structure-validation.md`](references/hanzi-structure-validation.md)：汉字拆解、偏旁命名和笔画改造的强制核验规则。
+- [`references/lettermark-validation.md`](references/lettermark-validation.md)：英文名、拼音和多字母组合的覆盖与识别核验规则。
 - [`references/video-index.md`](references/video-index.md)：109 条视频的发布时间顺序与主题索引。
 - [`agents/openai.yaml`](agents/openai.yaml)：Skill 的界面名称、简介和默认调用提示。
 

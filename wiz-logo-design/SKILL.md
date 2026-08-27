@@ -10,7 +10,7 @@ Turn brand meaning into a small, memorable visual relationship. Do not begin by 
 ## Workflow
 
 1. Extract the brand name, industry, audience, personality, required and prohibited associations, media sizes, and color constraints. State reasonable assumptions when essential information is missing.
-2. Build a three-column semantic inventory: name/character or letter features, industry/product features, and emotional/cultural features. If a direction manipulates Chinese characters, complete the structure gate in [Chinese character validation](references/hanzi-structure-validation.md) before proposing it.
+2. Build a three-column semantic inventory: name/character or letter features, industry/product features, and emotional/cultural features. If a direction manipulates Chinese characters, complete the structure gate in [Chinese character validation](references/hanzi-structure-validation.md). If it uses initials or a Latin name, complete the coverage gate in [lettermark validation](references/lettermark-validation.md) before proposing it.
 3. Select one primary creative relationship from [the method library](references/method-library.md). Add at most one supporting relationship. The concept must remain explainable in one sentence.
 4. Produce 3–5 genuinely different directions. For each direction, provide:
    - a concept sentence: “Use a feature of A to share, replace, reveal, or combine with B, expressing C”;
@@ -28,6 +28,7 @@ Turn brand meaning into a small, memorable visual relationship. Do not begin by 
 - Match the industry's visual grammar. A clever form that signals the wrong category is a failed logo.
 - Preserve legibility when manipulating Chinese characters or letters. Break convention only when the original form remains reconstructable at a glance.
 - Never infer a Chinese radical or component from meaning alone. Keep glyph structure, radical classification, dictionary meaning, and free association in separate fields; discard any concept whose claimed decomposition is unverified.
+- Never claim a multi-letter monogram unless every claimed letter is intentionally constructed and independently recoverable. When a brand supplies two or more useful initials, include at least one two-or-more-letter direction unless the user requests a single-letter mark.
 - Optical balance outranks strict geometric symmetry; intentionally uneven forms can look more stable.
 - Make the visual idea work before writing the rationale. A long story cannot rescue a weak mark.
 - Use the creator's methods as general design knowledge. Never copy a case composition, reproduce a published logo, or market the output as designed by the creator.
@@ -36,4 +37,5 @@ Turn brand meaning into a small, memorable visual relationship. Do not begin by 
 
 - Read [the method library](references/method-library.md) when generating or refining concepts.
 - Read [Chinese character validation](references/hanzi-structure-validation.md) whenever a concept decomposes, shares, replaces, removes, or renames a Chinese character component.
+- Read [lettermark validation](references/lettermark-validation.md) whenever a concept uses initials, a Latin brand name, pinyin, or a multi-letter monogram.
 - Read [the video source index](references/video-index.md) only when tracing methods to the chronological source inventory or checking coverage. Ordinary design tasks do not need the full index.
